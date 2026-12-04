@@ -1,6 +1,6 @@
 # How to log in
 
-This page explains how to log in to the [getcert.now](https://getcert.now/) website.
+This topic explains how to log in to the [getcert.now](https://getcert.now/) website.
 
 ## Steps
 
