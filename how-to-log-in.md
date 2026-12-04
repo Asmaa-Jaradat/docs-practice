@@ -9,3 +9,7 @@ This topic explains how to log in to the [getcert.now](https://getcert.now/) web
 3. The landing page appears, where you can browse practice exams for all categories.
 
 [Reset your password](https://getcert.now/forgot-password)
+
+## Troubleshooting
+
+If you see the `Invalid email or password` error, check your email and password, then try again.
