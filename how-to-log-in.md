@@ -12,7 +12,7 @@ You need a getcert.now account. If you don't have one, [create an account](https
 2. Enter your email and password, then click **Sign in**.
 3. The landing page appears, where you can browse practice exams for all categories.
 
-[Reset your password](https://getcert.now/forgot-password)
+[Reset your password](reset-your-password.md)
 
 ## Troubleshooting
 
